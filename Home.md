@@ -3,9 +3,8 @@ Welcome to Jesse Wilhite's GitHub Wiki Page! Here, you'll find an overview of my
 # About Me
 I'm a passionate Systems Administrator based in Missouri, with a deep love for programming and technology. I thrive on solving complex problems and creating efficient solutions that enhance user experiences.
 
-# Projects
-### Project 1: [Project Name]
-Description: This project centers around [brief project description]. It showcases my skills in [programming languages/technologies used], demonstrating my ability to [highlight key achievements]. Feel free to explore the codebase and documentation to learn more.
+### Desktop Organizer: [Link Here](https://github.com/jessewilhite/Desktop_Organizer)
+Description: I created an automated desktop organizer that will sort files by type and place in the respective folders. When I first started this project I had planned on automating it as a service to always be running but found that I prefer to manually run the file and control the cleanup more.
 
 ### Project 2: [Project Name]
 Description: In this project, I tackled [brief project description]. I leveraged [programming languages/technologies used] to develop a [feature/functionality], resulting in [impact/result]. Check out the repository for detailed insights into my approach.
@@ -16,8 +15,8 @@ Description: [Project description], [technologies used], and [unique aspects of 
 ## Open-Source Contributions
 I'm a firm believer in the power of open-source collaboration. Contributing to these projects has not only allowed me to give back to the community but also enhance my skills and learn from experienced developers.
 
-### Desktop Organizer: [Link Here](https://github.com/jessewilhite/Desktop_Organizer)
-Description: I created an automated desktop organizer that will sort files by type and place in the respective folders. When I first started this project I had planned on automating it as a service to always be running but found that I prefer to manually run the file and control the cleanup more. 
+### Project 1: [Open-Source Project Name]
+Description: My contributions to [project description] involved [describe your contributions, impact, etc.]. Collaborating with the project maintainers and other contributors exposed me to [insights gained]. 
 
 ### Project 2: [Open-Source Project Name]
 Description: My contributions to [project description] involved [describe your contributions, impact, etc.]. Collaborating with the project maintainers and other contributors exposed me to [insights gained].
